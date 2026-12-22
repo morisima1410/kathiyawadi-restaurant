@@ -1,0 +1,6 @@
+{
+  "name": "Pakwaan Kathiyawadi Restaurant",
+  "description": "Authentic Punjabi, Gujarati, and Kathiyawadi pure-vegetarian dining, daily specials, and online food ordering in Wadhwan, Surendranagar, Gujarat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
